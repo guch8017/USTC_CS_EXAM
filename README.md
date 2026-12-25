@@ -14,7 +14,7 @@
 | 计算系统概论A(ICS) | 安虹 | 本科 | 2023：[期中](Exams\ICS2023Mid.pdf) |
 | 代数结构 | 徐宏力 | 本科 | 2019：[下载](Exams/AlgebraicStructure2019.pdf)<br>2022：[下载](Exams/AlgebraicStructure2022.pdf)<br>2023：[下载](Exams/AlgebraicStructure2023.pdf) |
 | 数据结构 | 李金龙 | 本科 | 2022：[回忆版](Exams\DataStructure2022.md) |
-| 数据结构 | 信息科学技术学院 | 本科 | 2008/2009/2017/2018：[下载](Exams/DataStructureMulti.pdf) [原链接](https://icourse.club/course/20697/#review-59146) |
+| 数据结构 | 信息科学技术学院 | 本科 | 2008/2009/2017/2018：[下载](Exams/DataStructureMulti.pdf) [原链接](https://icourse.club/course/20697/#review-59146) [参考答案（学生整理，未校核）](https://icourse.club/course/26866/#review-107227) |
 | 数理逻辑(基础) | 许杨/刘贵全/陈小平 | 本科 | 2017/2018/2020 期末：[下载](Exams/MathematicalLogic2017T2020.pdf)<br>2020 期中：[下载](Exams/MathematicalLogic2020Mid.pdf)<br>2022 期末：[下载](Exams/MathematicalLogic2022Final.pdf)<br>2023 期末：[下载](Exams/MathematicalLogic2023Final.pdf) |
 | 计算机组成原理 | 未知 | 本科 | 2017：[下载](Exams/COD2017.pdf) |
 | 操作系统(H) | 陈香兰 | 本科 | 2017：[下载](Exams/OS2017.pdf)<br>2018：[下载](Exams/OS2018.pdf)<br>2021：[下载](Exams/OS2021.pdf)<br>2026春：[回忆版](Exams/OS2026Spring.pdf) [原链接](https://icourse.club/course/2680/#review-103550) |
